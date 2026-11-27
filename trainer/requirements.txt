@@ -1,0 +1,6 @@
+# 训练器依赖（只在 trainer/.venv 里装，运行时不需要）
+# torch 请用 CPU 版：
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy
+pillow
+onnx

@@ -1,0 +1,29 @@
+{
+  "engine": {
+    "title": "Stockfish 19（Windows x86-64 universal）",
+    "archive": "stockfish-windows-x86-64-universal.zip",
+    "member": "stockfish/stockfish-windows-x86-64-universal.exe",
+    "dest": "engine/stockfish.exe",
+    "size": 81431614,
+    "sha256": "3c8bf1f9ea66a09350a40df4f632288285ac206d99f33ab5842c408fc30b48a7",
+    "urls": [
+      "https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-x86-64-universal.zip",
+      "https://ghproxy.net/https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-x86-64-universal.zip",
+      "https://gh-proxy.com/https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-x86-64-universal.zip",
+      "https://mirror.ghproxy.com/https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-x86-64-universal.zip"
+    ]
+  },
+  "pip_mirrors": [
+    "https://pypi.tuna.tsinghua.edu.cn/simple",
+    "https://mirrors.aliyun.com/pypi/simple",
+    "https://mirrors.ustc.edu.cn/pypi/simple",
+    "https://pypi.org/simple"
+  ],
+  "python": {
+    "version": "3.12.8",
+    "urls": [
+      "https://www.python.org/ftp/python/3.12.8/python-3.12.8-amd64.exe",
+      "https://mirrors.huaweicloud.com/python/3.12.8/python-3.12.8-amd64.exe"
+    ]
+  }
+}

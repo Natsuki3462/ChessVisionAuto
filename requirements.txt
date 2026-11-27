@@ -1,0 +1,7 @@
+PyQt6
+python-chess
+mss
+numpy
+Pillow
+opencv-python-headless
+pyautogui

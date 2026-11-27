@@ -1,0 +1,19 @@
+# 运行环境（由 download.bat 重建）
+.venv/
+trainer/.venv/
+.cache/
+engine/
+torchinductor_*/
+
+# 用户数据：样式、截图、日志、配置
+profiles/*
+!profiles/.gitkeep
+captures/*
+!captures/.gitkeep
+config.json
+debug.log
+
+# Python 产物
+__pycache__/
+*.pyc
+*.pyo
