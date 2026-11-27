@@ -182,7 +182,7 @@ ChessVisionAuto\
 ├─ download.bat          一次性安装 / 修复（带网页进度）
 ├─ run.bat               启动程序
 ├─ requirements.txt      Python 依赖
-├─ PLAN.md / README.md   设计与使用说明
+├─ README.md             使用说明
 ├─ app\                 程序源码
 │   ├─ main.py           入口
 │   ├─ ui.py             主窗口
@@ -195,7 +195,6 @@ ChessVisionAuto\
 ├─ docs\images\         文档配图
 ├─ tools\setup\         安装器（网页界面 + 下载校验）
 ├─ trainer\             CNN 训练脚本（可选，运行时不依赖）
-├─ tests\               独立探针（不进正式程序）
 ├─ profiles\            标定样式（首次运行为空）
 ├─ captures\            调试截图与 session.log（首次运行为空）
 ├─ engine\              Stockfish（由 download.bat 下载，不入库）
