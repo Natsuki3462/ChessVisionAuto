@@ -4,6 +4,10 @@
 
 纯本地运行，不联网、不上传截图。所有文件、缓存、虚拟环境都在本文件夹内，删掉整个 `ChessVisionAuto` 文件夹即彻底卸载。
 
+![主界面](docs/images/main-window.png)
+
+> 主界面：左侧是识别预览（当前读到的棋盘），右侧是运行日志；上方一排是 标定 → 框定 → 自动识别 → 开始对弈 的完整流程。
+
 ---
 
 ## 快速开始
@@ -188,6 +192,7 @@ ChessVisionAuto\
 │   ├─ locate.py         棋盘定位与框微调
 │   ├─ controller.py     自动对弈主循环
 │   └─ engine.py         Stockfish 封装
+├─ docs\images\         文档配图
 ├─ tools\setup\         安装器（网页界面 + 下载校验）
 ├─ trainer\             CNN 训练脚本（可选，运行时不依赖）
 ├─ tests\               独立探针（不进正式程序）
